@@ -12,7 +12,6 @@ public class TestPerson {
         }
     }
 }
-
 class Person {
     private String name;
     private String address;
