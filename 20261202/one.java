@@ -46,7 +46,10 @@ public class one {
             }
         }
 
-        
+        @Override 
+        public String toString() {
+            return "name:"+name+"age:"+age+"score:"+score;
+        }
     }
 
     public class test {
@@ -65,7 +68,7 @@ public class one {
             System.out.println(stu.getname());
             System.out.println(stu.getage());
             System.out.println(stu.getscore());
-            
+            System.out.println(stu.toString());
         }
     }
 }
