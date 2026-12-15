@@ -3,6 +3,20 @@
   "configurations": [
     {
       "type": "java",
+      "name": "CalculatorClient",
+      "request": "launch",
+      "mainClass": "CalculatorClient",
+      "projectName": "multithread&network_7e9ada87"
+    },
+    {
+      "type": "java",
+      "name": "CalculatorServer",
+      "request": "launch",
+      "mainClass": "CalculatorServer",
+      "projectName": "multithread&network_7e9ada87"
+    },
+    {
+      "type": "java",
       "name": "tickets",
       "request": "launch",
       "mainClass": "tickets",
