@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "tickets",
+      "request": "launch",
+      "mainClass": "tickets",
+      "projectName": "multithread&network_7e9ada87"
+    },
+    {
+      "type": "java",
+      "name": "TimingTask",
+      "request": "launch",
+      "mainClass": "TimingTask",
+      "projectName": "multithread&network_7e9ada87"
+    },
+    {
+      "type": "java",
+      "name": "TimingTask$Test",
+      "request": "launch",
+      "mainClass": "TimingTask$Test",
+      "projectName": "multithread&network_7e9ada87"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": false,
+      "cwd": "/home/fedora/Java_Projects/Java_homework&expriment_lesson/multithread&network",
+      "program": "/home/fedora/Java_Projects/Java_homework&expriment_lesson/multithread&network/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
