@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "exceptions$ShapeTest",
+      "request": "launch",
+      "mainClass": "exceptions$ShapeTest",
+      "projectName": "final_relearning_12f9507e"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": false,
+      "cwd": "/home/fedora/Java_Projects/Java_homework&expriment_lesson/final_relearning",
+      "program": "/home/fedora/Java_Projects/Java_homework&expriment_lesson/final_relearning/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
