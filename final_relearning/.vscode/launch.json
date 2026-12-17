@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "genericstwo$ShoppingTest",
+      "request": "launch",
+      "mainClass": "genericstwo$ShoppingTest",
+      "projectName": "final_relearning_12f9507e"
+    },
+    {
+      "type": "java",
       "name": "generics",
       "request": "launch",
       "mainClass": "generics",

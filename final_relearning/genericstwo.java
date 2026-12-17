@@ -1,7 +1,7 @@
 import java.util.*;
 
 public class genericstwo {
-    class Product {
+    static class Product {
         String id;
         String name;
         double price;
@@ -22,15 +22,19 @@ public class genericstwo {
             return price;
         }
     }
-    class OrderItem {
+    static class OrderItem {
         Product prd;
         int quanity;
 
+        public OrderItem(int quanity,Product prd) {
+            this.quanity=quanity;
+            this.prd=prd;
+        }        
         double getSubtotal() {
             return quanity*prd.price;
         }
     }
-    class Order {
+    static class Order {
         String orderid;
         List<OrderItem> Items;
 
@@ -52,7 +56,24 @@ public class genericstwo {
 
     public class ShoppingTest {
         public static void main(String[] args) {
-            
+            List<Product> listofproduct=new ArrayList<>();
+            listofproduct.add(new Product("001", "B747", 10));
+            listofproduct.add(new Product("002", "A330", 76));
+            listofproduct.add(new Product("003", "B777", 22));
+            listofproduct.add(new Product("004", "A350", 45));
+
+            List<OrderItem> listofitem=new ArrayList<>();
+            listofitem.add(new OrderItem(2,listofproduct.get(0)));
+            listofitem.add(new OrderItem(1,listofproduct.get(1)));
+            listofitem.add(new OrderItem(3,listofproduct.get(2)));
+            listofitem.add(new OrderItem(4,listofproduct.get(3)));
+
+            Order order=new Order("001");
+            order.addItem(listofitem.get(0));
+            order.addItem(listofitem.get(1));
+            order.addItem(listofitem.get(2));
+            order.addItem(listofitem.get(3));
+            System.out.println(order.gettotalAmount());
         }
     }
 }
