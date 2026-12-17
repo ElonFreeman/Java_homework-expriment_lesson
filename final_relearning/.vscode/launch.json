@@ -3,6 +3,27 @@
   "configurations": [
     {
       "type": "java",
+      "name": "generics",
+      "request": "launch",
+      "mainClass": "generics",
+      "projectName": "final_relearning_12f9507e"
+    },
+    {
+      "type": "java",
+      "name": "interfaces",
+      "request": "launch",
+      "mainClass": "interfaces",
+      "projectName": "final_relearning_12f9507e"
+    },
+    {
+      "type": "java",
+      "name": "interface_generics",
+      "request": "launch",
+      "mainClass": "interface_generics",
+      "projectName": "final_relearning_12f9507e"
+    },
+    {
+      "type": "java",
       "name": "exceptions$ShapeTest",
       "request": "launch",
       "mainClass": "exceptions$ShapeTest",
